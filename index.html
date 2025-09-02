@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/index.css">
+  <title>WEBET9151 Website</title>
+  
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Lion_rampant.svg/1024px-Lion_rampant.svg.png" alt="Logo">
+      <h1>WEBET9151<br><small>WEBET9151.com</small></h1>
+    </div>
+
+    <div class="header-right">
+      <div class="login">
+        <input type="text" placeholder="Username">
+        <input type="password" placeholder="Password">
+        <button id="signin-btn">Sign In</button>
+      </div>
+      <!-- Dropdown -->
+      <select class="lang-select" onchange="setLanguage(this.value)">
+        <option value="en">English</option>
+        <option value="km">ខ្មែរ</option>
+      </select>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html" class="active"><img src="https://cdn-icons-png.flaticon.com/512/1946/1946488.png" alt=""><span id="nav-home" style="color: rgb(255, 200, 0);">HOME</span></a>
+    <a href="casino.html"><img src="https://cdn-icons-png.flaticon.com/512/833/833524.png" alt=""><span id="nav-casino">CASINO</span></a>
+    <a href="sportsbook.html"><img src="https://cdn-icons-png.flaticon.com/512/940/940882.png" alt=""><span id="nav-sports">SPORTSBOOK</span></a>
+    <a href="lotto.html"><img src="https://cdn-icons-png.flaticon.com/512/1041/1041880.png" alt=""><span id="nav-lotto">LOTTO</span></a>
+    <a href="cockfight.html"><img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt=""><span id="nav-cockfight">COCKFIGHT</span></a>
+    <a href="game.html"><img src="https://cdn-icons-png.flaticon.com/512/105/105224.png" alt=""><span id="nav-games">GAMES</span></a>
+    <a href="fishing.html"><img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt=""><span id="nav-fishing">FISHING</span></a>
+  </nav>
+
+  <!-- Marquee -->
+  <div class="marquee">
+    <span id="marquee-text">🔊 We wish you good luck and have a beautiful day... Welcome To WEBET9151 🔊</span>
+  </div>
+
+  <!-- Slideshow -->
+  <section class="hero">
+    <div class="slideshow-container">
+      <div class="slides"><img src="img/1.png" alt="Slide 1"></div>
+      <div class="slides"><img src="img/2.png" alt="Slide 2"></div>
+      <div class="slides"><img src="img/3.png" alt="Slide 3"></div>
+
+      <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+      <div class="dot-container">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <!-- <section class="categories">
+    <a href="casino.html"><div class="card" ><div>🎲</div><div id="cat-casino">Casino</div><button id="btn-enter">Enter</button></div></a>
+    
+    <div class="card"><div>🏆</div><div id="cat-sports">Sports</div><button>Enter</button></div>
+    <div class="card"><div>🎟️</div><div id="cat-lotto">Lotto</div><button>Enter</button></div>
+    <div class="card"><div>🎮</div><div id="cat-arcade">Arcade</div><button>Enter</button></div>
+    <div class="card"><div>👑</div><div id="cat-games">Games</div><button>Enter</button></div>
+    <div class="card"><div>🐟</div><div id="cat-fishing">Fishing</div><button>Enter</button></div>
+  </section> -->
+
+
+  <section class="categories">
+    <a href="casino.html">
+        <div class="card" >
+            <img src="img/4.png" alt="">
+        </div>
+        <div class="text">
+            <p>Casino</p>
+        </div>
+        <!-- <div>🎲</div> -->
+            <!-- <div id="cat-casino">Casino</div> -->
+            <!-- <button id="btn-enter">Enter</button> -->
+    </a>
+    <a href="sportsbook.html">
+        <div class="card" >
+            <img src="img/4.png" alt="">
+        </div>
+        <div class="text">
+            <p>SportBook</p>
+        </div>
+        <!-- <div>🎲</div> -->
+            <!-- <div id="cat-casino">Casino</div> -->
+            <!-- <button id="btn-enter">Enter</button> -->
+    </a>
+    <a href="lotto.html">
+        <div class="card" >
+            <img src="img/4.png" alt="">
+        </div>
+        <div class="text">
+            <p>Lotto</p>
+        </div>
+        <!-- <div>🎲</div> -->
+            <!-- <div id="cat-casino">Casino</div> -->
+            <!-- <button id="btn-enter">Enter</button> -->
+    </a>
+    <a href="casino.html">
+        <div class="card" >
+            <img src="img/4.png" alt="">
+        </div>
+        <div class="text">
+            <p>COCKFIGHT</p>
+        </div>
+        <!-- <div>🎲</div> -->
+            <!-- <div id="cat-casino">Casino</div> -->
+            <!-- <button id="btn-enter">Enter</button> -->
+    </a>
+    <a href="casino.html">
+        <div class="card" >
+            <img src="img/4.png" alt="">
+        </div>
+        <div class="text">
+            <p>Games</p>
+        </div>
+        <!-- <div>🎲</div> -->
+            <!-- <div id="cat-casino">Casino</div> -->
+            <!-- <button id="btn-enter">Enter</button> -->
+    </a>
+    <a href="casino.html">
+        <div class="card" >
+            <img src="img/4.png" alt="">
+        </div>
+        <div class="text">
+            <p>FISHING</p>
+        </div>
+        <!-- <div>🎲</div> -->
+            <!-- <div id="cat-casino">Casino</div> -->
+            <!-- <button id="btn-enter">Enter</button> -->
+    </a>
+    
+    <div class="card"><div>🏆</div><div id="cat-sports">Sports</div><button>Enter</button></div>
+    <div class="card"><div>🎟️</div><div id="cat-lotto">Lotto</div><button>Enter</button></div>
+    <div class="card"><div>🎮</div><div id="cat-arcade">Arcade</div><button>Enter</button></div>
+    <div class="card"><div>👑</div><div id="cat-games">Games</div><button>Enter</button></div>
+    <div class="card"><div>🐟</div><div id="cat-fishing">Fishing</div><button>Enter</button></div>
+  </section>
+
+  <!-- Scripts -->
+  <script>
+    // Slideshow
+    let slideIndex = 1;
+    showSlides(slideIndex);
+    function plusSlides(n) { showSlides(slideIndex += n); }
+    function currentSlide(n) { showSlides(slideIndex = n); }
+    function showSlides(n) {
+      let i, slides = document.getElementsByClassName("slides");
+      let dots = document.getElementsByClassName("dot");
+      if (n > slides.length) { slideIndex = 1 }
+      if (n < 1) { slideIndex = slides.length }
+      for (i = 0; i < slides.length; i++) slides[i].style.display = "none";
+      for (i = 0; i < dots.length; i++) dots[i].className = dots[i].className.replace(" active", "");
+      slides[slideIndex-1].style.display = "block";
+      dots[slideIndex-1].className += " active";
+    }
+    setInterval(() => { plusSlides(1); }, 3000);
+
+    // Translations
+    const translations = {
+      en: {
+        signin: "Sign In",
+        marquee: "🔊 We wish you good luck and have a beautiful day... Welcome To 12MACAO 🔊",
+        nav: ["HOME","CASINO","SPORTSBOOK","LOTTO","COCKFIGHT","GAMES","FISHING"],
+        cat: ["Casino","Sports","Lotto","Arcade","Games","Fishing"],
+        enter: "Enter"
+      },
+      km: {
+        signin: "ចូល",
+        marquee: "🔊 សូមជូនពរឱ្យអ្នកសំណាងល្អ និងមានថ្ងៃល្អសប្បាយ... សូមស្វាគមន៍មកកាន់ 12MACAO 🔊",
+        nav: ["ទំព័រដើម","កាស៊ីណូ","កីឡា","ឆ្នោត","តៃ","ហ្គេម","នេសាទ"],
+        cat: ["កាស៊ីណូ","កីឡា","ឆ្នោត","ហ្គេមអាកាដេ","ហ្គេម","នេសាទ"],
+        enter: "ចូល"
+      }
+    };
+
+    function setLanguage(lang) {
+      document.getElementById("signin-btn").innerText = translations[lang].signin;
+      document.getElementById("marquee-text").innerText = translations[lang].marquee;
+      document.getElementById("nav-home").innerText = translations[lang].nav[0];
+      document.getElementById("nav-casino").innerText = translations[lang].nav[1];
+      document.getElementById("nav-sports").innerText = translations[lang].nav[2];
+      document.getElementById("nav-lotto").innerText = translations[lang].nav[3];
+      document.getElementById("nav-cockfight").innerText = translations[lang].nav[4];
+      document.getElementById("nav-games").innerText = translations[lang].nav[5];
+      document.getElementById("nav-fishing").innerText = translations[lang].nav[6];
+      document.getElementById("cat-casino").innerText = translations[lang].cat[0];
+      document.getElementById("cat-sports").innerText = translations[lang].cat[1];
+      document.getElementById("cat-lotto").innerText = translations[lang].cat[2];
+      document.getElementById("cat-arcade").innerText = translations[lang].cat[3];
+      document.getElementById("cat-games").innerText = translations[lang].cat[4];
+      document.getElementById("cat-fishing").innerText = translations[lang].cat[5];
+      document.getElementById("btn-enter").innerText = translations[lang].enter;
+    }
+  </script>
+</body>
+</html>
